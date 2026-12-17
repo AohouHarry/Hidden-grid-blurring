@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "隐格打码",
+  "description": "点击工具栏或右键菜单，截取当前网页的可见区域，在本机裁剪、打码、复制。",
+  "version": "1.1.0",
+  "permissions": ["activeTab", "contextMenus"],
+  "icons": {"128": "icon.png"},
+  "action": {
+    "default_title": "截取当前网页并打码",
+    "default_icon": "icon.png"
+  },
+  "background": {"service_worker":"background.js"},
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {"default":"Alt+Shift+Y", "mac":"Alt+Shift+Y"}
+    },
+    "open-editor": {
+      "description": "打开空白编辑器，用于粘贴截图或打开文件",
+      "global": true
+    }
+  }
+}
